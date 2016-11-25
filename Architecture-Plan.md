@@ -22,6 +22,7 @@ MongoDB will be used for storing data because it is JSON-friendly and NoSQL. It 
 It was needed to make some decisions in order to create the plan of the system, such as the followings:
 * to use **Android** as the client and the front-end: it is easy to implement and a well-known platform
 * to use **REST and JSON** as the main communication protocoll and request / response format
+* to use **AWS EC2** as IaaS: we don't have physical servers and for a limited usage it is free
 * to use **Nodejs** as the programming language of a core module: it is perfect for REST and JSON, the code is shorter then Java and also easy to implement and deploy
 * to use **Python** as the programming language of a natural language module: it has already a good natural language library
 * to use **MongoDB** as the database of the back-end application: JSON-friendly and NoSQL
