@@ -25,4 +25,4 @@ It was needed to make some decisions in order to create the plan of the system, 
 * to use **Nodejs** as the programming language of a core module: it is perfect for REST and JSON, the code is shorter then Java and also easy to implement and deploy
 * to use **Python** as the programming language of a natural language module: it has already a good natural language library
 * to use **MongoDB** as the database of the back-end application: JSON-friendly and NoSQL
-* to use **external APIs** in the core module: it is easier to use third-party services instead of build a lot of already implemented tools.
+* to use **external APIs** in the core module: it is easier to use third-party services instead of building a lot of already implemented tools.
