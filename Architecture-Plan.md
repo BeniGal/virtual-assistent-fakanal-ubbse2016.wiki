@@ -13,6 +13,16 @@ The core of the back-end will be a Nodejs server application, making external RE
 ### Natural Language Module
 The analysis of the questions and commands will be made with the natural language module written in Python as the programming language already has a library for text analysis. It will be deployed to the same host as the core module but when scaling it can be deployed on other machines as well. It will only listen to the calls of the core module.
 ### Database
-MongoDB will be used for storing data because it is JSON-friendly and NoSQL. It will be hosted on the same machine as the core and natural language modules. The core will use the Mongoose driver for Nodejs for communication.
+MongoDB will be used for storing data because it is JSON-friendly and NoSQL. It will be hosted on the same machine as the core and natural language modules. The core will use the Mongoose driver for Nodejs in order to communicate with the .
 
-[[img/backend.png]]
+## Communication Diagram
+![Architecture](https://s17.postimg.org/f15bh60xp/architecture.png)
+
+# Signicant Decisions
+It was needed to make some decisions in order to create the plan of the system, such as the followings:
+* to use **Android** as the client and the front-end: it is easy to implement and a well-known platform
+* to use **REST and JSON** as the main communication protocoll and request / response format
+* to use **Nodejs** as the programming language of a core module: it is perfect for REST and JSON, the code is shorter then Java and also easy to implement and deploy
+* to use **Python** as the programming language of a natural language module: it has already a good natural language library
+* to use **MongoDB** as the database of the back-end application: JSON-friendly and NoSQL
+* to use **external APIs** in the core module: it is easier to use third-party services instead of build a lot of already implemented tools.
