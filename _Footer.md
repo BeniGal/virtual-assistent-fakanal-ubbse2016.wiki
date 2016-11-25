@@ -1,1 +1,1 @@
-![Team Logo](https://s12.postimg.org/kxmrpidhp/fakan_l.jpg)
+![Team Logo](https://s21.postimg.org/l5fvewu4n/fakan_l_kicsi.jpg)
