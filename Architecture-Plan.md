@@ -19,7 +19,7 @@ MongoDB will be used for storing data because it is JSON-friendly and NoSQL. It 
 ![Architecture](https://s17.postimg.org/f15bh60xp/architecture.png)
 
 ## Component Diagram
-![Components](https://s18.postimg.org/63t1un5x5/Components.png)
+![Components](https://s16.postimg.org/ar4he1mol/Components.png)
 
 # Significant Decisions
 It was needed to make some decisions in order to create the plan of the system, such as the followings:
