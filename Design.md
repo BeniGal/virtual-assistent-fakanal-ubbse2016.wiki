@@ -1,4 +1,3 @@
-# WORK IN PROGRESS!
 ### Scope
 
 The scope of this document is to list and detail the major design decision of the virtual-assistant project. This includes design patterns, class structures, and use-cases.
@@ -13,6 +12,8 @@ We also use the express module-s builtin support for the Middleware pattern to i
 
 > NOTE: Since we are using nodejs and python as our primary languages for the project, there aren't many classes used, so a module diagram will be used instead.
 
+[[img/class.png]]
+
 ### Sequence Diagram
 
 The below diagram shows the basic flow.
@@ -21,3 +22,5 @@ A few things to note:
 > In case of a action, the assistant might open another app, or display a image/video to the user.
 > Some request-response pairs might be stored in a database for faster retrieval.
 > A different search endpoint might be used for certain types of requests. (Example: Video requests will be search using the youtube API) 
+
+[[img/Scenario.png]]
